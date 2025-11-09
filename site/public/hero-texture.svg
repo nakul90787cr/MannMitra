@@ -1,0 +1,20 @@
+<svg width="2400" height="900" viewBox="0 0 2400 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 100) rotate(45) scale(800 500)">
+      <stop offset="0" stop-color="#b8f2e6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#b8f2e6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(2200 50) rotate(0) scale(900 600)">
+      <stop offset="0" stop-color="#c8c6ff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#c8c6ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1200 950) rotate(0) scale(700 500)">
+      <stop offset="0" stop-color="#e7c888" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e7c888" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="2400" height="900" fill="#fafafa"/>
+  <circle cx="200" cy="100" r="800" fill="url(#g1)" />
+  <circle cx="2200" cy="50" r="900" fill="url(#g2)" />
+  <circle cx="1200" cy="950" r="700" fill="url(#g3)" />
+</svg>
